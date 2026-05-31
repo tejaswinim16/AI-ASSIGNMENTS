@@ -1,0 +1,31 @@
+{
+    "slow": {
+        "issue": "Slow Laptop",
+        "solution": "🐌 Too many background spells detected!\n\n🪄 Close unused enchanted apps\n⚡ Cast Restartus Charm\n📜 Clear temporary cursed files"
+    },
+
+    "battery": {
+        "issue": "Battery Drain",
+        "solution": "🔋 Your battery crystal is weakening!\n\n✨ Lower Lumos brightness\n⚡ Enable Power Saving Potion\n🪄 Close power-hungry beasts"
+    },
+
+    "wifi": {
+        "issue": "Internet Problem",
+        "solution": "📶 The WiFi owls are lost in the Forbidden Forest 🦉\n\n✨ Restart the router relic\n⚡ Reconnect magical network\n🪄 Use Network Restoration Spell"
+    },
+
+    "heat": {
+        "issue": "Laptop Overheating",
+        "solution": "🔥 Dragon-level overheating detected!\n\n❄ Clean magical vents\n🪄 Use cooling artifact\n⚡ Close dark-magic software"
+    },
+
+    "virus": {
+        "issue": "Virus Attack",
+        "solution": "☠ Dark magic has entered your machine!\n\n🛡 Run antivirus ritual\n⚡ Remove cursed applications\n🪄 Update protection wards"
+    },
+
+    "thank": {
+        "issue": "Gratitude",
+        "solution": "🦉 Always here to help, young wizard! ⚡✨"
+    }
+}
